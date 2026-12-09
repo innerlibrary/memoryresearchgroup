@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>P2P Demo Day</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex, noarchive, nosnippet, noimageindex">
+<meta name="description" content="For the last session of the year, the Memory Research Group will host a P2P demo day. This session offers participants a chance to share their work with the group.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Memory Research Group">
+<meta property="og:title" content="P2P Demo Day">
+<meta property="og:description" content="For the last session of the year, the Memory Research Group will host a P2P demo day. This session offers participants a chance to share their work with the group.">
+<meta property="og:url" content="https://memoryresearch.group/2026/demo-day/">
+<meta property="og:image" content="https://memoryresearch.group/og/demo-day.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://memoryresearch.group/og/demo-day.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Marcellus+SC&display=swap">
+<style>
+/* Layout: one narrow reading column, like a printed leaflet, with a hand-drawn emblem and hand-ruled dividers. Deliberately single-theme: white paper, black ink. */
+:root{
+  --paper:#ffffff; --ink:#420f07; --ink-soft:#420f07; --rule:#420f07;
+  --sapphire:#142b63; --garnet:#6b1328; --viridian:#173f36; --gold:#edb042; --gold-deep:#b97d1f;
+  --display:"Marcellus","EB Garamond",Georgia,"Times New Roman",serif;
+  --italic:"EB Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Marcellus SC","Marcellus",Georgia,serif;
+  --body:"EB Garamond",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+html,body{background:var(--paper);color:var(--ink)}
+body{font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{max-width:40rem;margin:0 auto;padding-block:28px 64px;display:flex;flex-direction:column;gap:30px}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ink);text-decoration-thickness:2px}
+a:focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
+header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px}
+.mark{font-family:var(--caps);font-size:1.05rem;letter-spacing:.14em;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-family:var(--italic);font-style:italic;font-size:1.05rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{display:flex;flex-direction:column;align-items:center;gap:26px}
+.emblem{width:min(260px,70vw);height:auto;display:block}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;letter-spacing:.01em;text-align:center;margin:0;text-wrap:balance}
+.lede{margin:0;font-size:1.12rem}
+.lede em{font-style:italic}
+h2{font-family:var(--caps);font-weight:400;font-size:1.45rem;letter-spacing:.12em;margin:0 0 16px}
+section p{margin:0 0 12px}
+.rule{display:block;width:100%;height:14px}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.plain li{padding-left:1.1em;position:relative}
+ul.plain li::before{content:"";position:absolute;left:0;top:.62em;width:.42em;height:.42em;border:1px solid var(--ink);border-radius:50%}
+.when{font-family:var(--italic);font-style:italic}
+.pairs li{display:grid;grid-template-columns:1fr;gap:2px}
+.more{font-family:var(--italic);font-style:italic;font-size:1.08rem}
+.foot{font-size:.95rem;color:var(--ink-soft)}
+@media (min-width:640px){.hero{gap:30px}}
+.rose-link{display:block;border-radius:50%;line-height:0}
+.rose-link .glz{opacity:1;transition:opacity .5s ease}
+.rose-link .emblem{transition:transform .6s ease}
+.rose-link:hover .glz,.rose-link:focus-visible .glz{opacity:1}
+.rose-link:hover .emblem,.rose-link:focus-visible .emblem{transform:scale(1.025)}
+.rose-link:focus-visible{outline:2px dashed var(--ink);outline-offset:6px}
+.intro{display:flex;flex-direction:column;gap:12px}
+.intro p{margin:0}
+.q1{font-family:var(--display);font-size:clamp(1.7rem,5vw,2.2rem);line-height:1.1;text-align:center}
+.q2{font-family:var(--italic);font-style:italic;font-size:1.2rem;text-align:center;text-wrap:balance;margin-bottom:6px!important}
+.cta{display:inline-block;font-family:var(--display);font-style:normal;font-size:1rem;letter-spacing:.04em;text-decoration:none;padding:7px 16px;border:1px solid var(--ink);border-radius:2px}
+.cta:hover{background:var(--ink);color:var(--paper)}
+.intro .cta{align-self:center}
+.intro p:has(.cta){text-align:center}
+.zones{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--caps);font-size:.95rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.zones span{padding:0 12px;border-left:1px solid var(--ink)}
+.zones span:first-child{padding-left:0;border-left:0}
+details.local{margin:0 0 16px}
+details.local summary{cursor:pointer;font-family:var(--italic);font-style:italic;font-size:1rem;width:max-content;max-width:100%}
+details.local ul{margin-top:10px}
+.tzname{color:var(--ink-soft);font-size:.92rem}
+.tzname::before{display:none}
+.sessions{margin-bottom:16px}
+.add{font-family:var(--italic);font-style:italic;font-size:.9rem;color:var(--ink-soft);white-space:nowrap}
+.links2{display:flex;flex-wrap:wrap;gap:6px 22px}
+.years{display:flex;flex-direction:column;gap:20px}
+.year{display:grid;grid-template-columns:4.2rem 1fr;gap:12px}
+.yr{font-family:var(--caps);font-size:1.15rem;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.yt{min-width:0}
+.yt p{margin:0 0 6px}
+.rq{font-style:italic}
+.tbd{color:var(--ink);font-style:italic;font-size:.95em;opacity:.8}
+section{display:flex;flex-direction:column;gap:14px}
+section p,section h2{margin:0}
+section h2{margin-bottom:4px}
+.intro{gap:14px}
+.cta-wrap{text-align:center;margin:26px 0!important}
+.cta{text-transform:uppercase;letter-spacing:.14em!important;font-size:.92rem!important;padding:11px 22px!important}
+ol.sessions{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--ink)}
+.sess{display:grid;grid-template-columns:4.4rem 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(66,15,7,.25)}
+.sd{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05}
+.sm{font-family:var(--caps);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.sday{font-family:var(--display);font-size:2rem}
+.sw{min-width:0;display:flex;flex-direction:column;gap:2px}
+.st{font-family:var(--display);font-size:1.2rem}
+.sk{font-size:1rem}
+.sx{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.9rem;color:var(--ink-soft);margin-top:4px}
+.groups{display:flex;flex-direction:column;gap:16px}
+.grp{display:grid;grid-template-columns:4.4rem 1fr;gap:16px}
+.gl{font-family:var(--caps);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.gi{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.yt p{margin:0 0 8px}
+@media (max-width:420px){.sess,.grp,.year{grid-template-columns:3.6rem 1fr;gap:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Type system: three styles only.
+   1. Headings: Marcellus, uppercase (section headings, plus "What is memory?").
+   2. Labels: Marcellus, small, uppercase, letter-spaced (masthead, menu, buttons, dates, years, group labels, times).
+   3. Text: EB Garamond at one size, black; italic only for titles of works. */
+.mark,nav a,.cta,.zones span,.yr,.sm,.sday,.gl{font-family:var(--display)!important;font-style:normal!important;font-weight:400;font-size:.8rem!important;letter-spacing:.14em!important;text-transform:uppercase}
+nav{font-family:var(--display);font-style:normal}
+h2{font-family:var(--display);text-transform:uppercase}
+.q2,.rq,.more,.add,.st,.sk,.sx,.when{font-family:var(--body)!important;font-style:normal!important;font-size:1em!important;color:var(--ink)!important}
+.q2 em,.sk em,.rq em{font-style:italic}
+.sk em{font-style:italic!important}
+.sd{flex-direction:row!important;gap:.4em;padding-top:4px}
+.sday{line-height:1.05}
+.sw{gap:0}
+.sx{margin-top:2px}
+.yr,.gl{padding-top:4px}
+.q2{text-align:center}
+
+/* sessions: one rule weight throughout, with room above the list */
+ol.sessions{border-top:1px solid rgba(66,15,7,.3)!important;margin-top:14px!important}
+.sess{border-bottom:1px solid rgba(66,15,7,.3)!important}
+.arrow{font-family:var(--body);font-style:italic;font-size:1em}
+
+/* upcoming sessions: a plain two-column list, no rules */
+h3.sub{font-family:var(--display);font-weight:400;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin:10px 0 0}
+ol.sessions{border-top:0!important;margin:0!important;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.sess{display:grid!important;grid-template-columns:4.4rem 1fr;gap:16px;padding:0!important;border-bottom:0!important}
+.sess .sm{padding-top:3px;white-space:nowrap}
+.sess .sw{display:block;min-width:0}
+section .cta-wrap{margin:6px 0!important}
+ol.sessions{margin-top:0!important}
+
+header.top nav a{font-family:var(--italic)!important;font-style:italic!important;font-size:1.05rem!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important}
+header.top nav a:hover{text-decoration:underline!important;color:var(--ink)}
+
+.cta-wrap,section .cta-wrap,.intro .cta-wrap{margin:20px 0!important}
+ol.sessions{margin-top:-4px!important}
+
+
+/* sticky gold header bar */
+html{font-size:18px}
+body{font-size:17px!important}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--gold)}
+header.bar{display:block!important;position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--gold);
+  margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.bar-in{max-width:40rem;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px}
+.bar .mark{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.bar .mini{width:20px;height:20px;flex:none}
+.bar .mini .glz{filter:none}
+header.top.bar nav a{font-size:17px!important}
+header.top.bar nav a:hover{color:var(--ink)!important;text-decoration:underline!important}
+.bar a:focus-visible{outline-color:var(--ink)}
+section,[id]{scroll-margin-top:72px}
+
+/* wordmark as tall as the icon; more room above the emblem */
+.bar .mark span{font-size:17px!important;letter-spacing:.12em!important;line-height:1.2}
+.bar .mark{gap:12px}
+@media (max-width:520px){.bar .mini{width:18px;height:18px}header.bar{padding-top:16px!important;padding-bottom:14px!important}.bar-in{row-gap:10px!important}}
+.page{padding-top:64px!important}
+
+html,body{margin:0}
+</style>
+<style>
+.groups .grp p{margin:0}
+.grp{grid-template-columns:6.4rem 1fr!important}
+ol.sessions{gap:14px!important}
+.desc{display:inline-block;margin-top:2px}
+.q1{margin-bottom:6px!important}
+</style>
+<style>
+ol.sessions{gap:0!important;margin-top:6px!important}
+ol.sessions .sess{padding:12px 0!important;border-bottom:1px solid rgba(66,15,7,.14)!important}
+ol.sessions .sess:first-child{border-top:1px solid rgba(66,15,7,.14)!important}
+</style>
+<style>
+.dd-head{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.dd-head h1{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,5vw,2.2rem);line-height:1.1;text-transform:uppercase;letter-spacing:.06em;margin:0}
+.dd-date{text-wrap:balance;font-family:var(--display);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin:0}
+.tz{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:4px 0 0}
+.tz label{font-family:var(--display);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.tz select{font:inherit;font-family:var(--body);color:var(--ink);background:#fff;border:1px solid var(--ink);border-radius:2px;min-height:40px;padding:0 10px;max-width:100%}
+.tz select:focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
+ol.run{list-style:none;margin:6px 0 0;padding:0}
+ol.run li{display:grid;grid-template-columns:5.8rem 1fr;gap:16px;padding:12px 0;border-bottom:1px solid rgba(66,15,7,.14)}
+ol.run li:first-child{border-top:1px solid rgba(66,15,7,.14)}
+ol.run time{font-family:var(--display);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;padding-top:3px;font-variant-numeric:tabular-nums}
+ol.run .who{min-width:0}
+ol.run .tag{font-style:italic}
+.note{margin:0}
+@media (max-width:420px){ol.run li{grid-template-columns:4.9rem 1fr;gap:12px}}
+.rose{line-height:0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="wob" x="-5%" y="-150%" width="110%" height="400%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+  <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter>
+  <filter id="glaze" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="grain"/><feComposite in="SourceGraphic" in2="grain" operator="in" result="g"/><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="w"/><feDisplacementMap in="g" in2="w" scale="5"/></filter>
+  <symbol id="r" viewBox="0 0 600 14" preserveAspectRatio="none"><path d="M2,7 Q150,4 300,7.5 T598,6.5" fill="none" stroke="#420f07" stroke-width="1.2" filter="url(#wob)"/><path d="M4,9 Q160,7 310,9.4 T596,8.6" fill="none" stroke="#420f07" stroke-width=".5" opacity=".55" filter="url(#wob)"/></symbol>
+</svg>
+
+<header class="top bar">
+  <div class="bar-in">
+    <a class="mark" href="../../"><svg class="mini" id="mini" viewBox="-156 -156 312 312" aria-hidden="true"><g class="glz" filter="url(#glaze)" style="mix-blend-mode:multiply"></g><g class="ink" fill="none" stroke="#420f07" stroke-linecap="round" stroke-linejoin="round"></g></svg><span>MEMORY RESEARCH GROUP</span></a>
+    <nav aria-label="Sections"><a href="../../#sessions">Sessions</a><a href="../../#research">Research</a><a href="../../#background">Background</a></nav>
+  </div>
+</header>
+
+<div class="page">
+  <div class="hero">
+    <div class="rose">
+      <svg class="emblem" id="rose" viewBox="-156 -156 312 312" role="img" aria-label="A quatrefoil emblem">
+        <g class="glz" filter="url(#glaze)" style="mix-blend-mode:multiply"></g>
+        <g class="ink" fill="none" stroke="#420f07" stroke-linecap="round" stroke-linejoin="round" filter="url(#ink)"></g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="dd-head">
+    <h1>P2P Demo Day</h1>
+    <p class="dd-date">Thursday, December 17, 2026: <span id="hdUtc">17:00 UTC</span></p>
+  </div>
+
+  <section class="intro" aria-label="About the P2P demo day">
+    <p>For the last session of the year, the Memory Research Group will host a P2P demo day. We’ll meet on the Protocol Institute Discord in the #nebraska-room: <a href="https://discord.gg/FdbwqmKX6S?event=1392888176875405344" target="_blank" rel="noopener">Join here</a>.</p>
+    <p>Over the past year, many of us may have carried our memory-related readings into our own projects. Some are software tools, while others are archives, translations, artworks, essays in progress, or small experiments. This session offers participants a chance to share their work with the group.</p>
+    <p>Since the session relies on peer exchange, we ask everyone to come ready to give feedback, as well as receive it. You can attend even if you didn’t submit a project, and you don’t need to register.</p>
+    <p>To be clear, no funding is attached to the P2P demo day, and we won’t record the event. Our intention is to surface shared interests between projects, hopefully leading to collaboration after the session ends.</p>
+    <p>This P2P demo day represents a small, quiet, and informal culmination of the year, like a holiday party for hobby projects.</p>
+  </section>
+
+  <svg class="rule" aria-hidden="true"><use href="#r"/></svg>
+
+  <section id="schedule" aria-labelledby="h-schedule">
+    <h2 id="h-schedule">SCHEDULE</h2>
+    <p>Each presenter has an 11-minute slot, with a 6 to 7 minute demo followed by discussion. Times below follow the time zone you choose.</p>
+    <div class="tz"><label for="tz">Your time zone</label><select id="tz"></select></div>
+    <ol class="run" id="run"></ol>
+  </section>
+</div>
+
+<script>
+(function(){
+ /* the quatrefoil emblem, after the Demo Day graphics */
+ const NS="http://www.w3.org/2000/svg";
+ const draw=(svg,W)=>{if(!svg)return;
+ const G=svg.querySelector(".glz"),K=svg.querySelector(".ink");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+ const P=(r,deg)=>{const a=(deg-90)*Math.PI/180;return [r*Math.cos(a),r*Math.sin(a)]};
+ const circ=(x,y,r)=>`M${x+r},${y}A${r},${r} 0 1 1 ${x-r},${y}A${r},${r} 0 1 1 ${x+r},${y}Z`;
+ const line=(d,w,extra)=>el("path",Object.assign({d,"stroke-width":w*W},extra||{}),K);
+ const glass=(d,c,op,extra)=>el("path",Object.assign({d,fill:c,opacity:op},extra||{}),G);
+ const GOLD="#edb042",UMBER="#704c40",ASH="#cebfbf";
+ /* rim */
+ line(circ(0,0,150),1.6);line(circ(0,0,144),.6);
+ /* four great lobes, each with a small point at its outer edge */
+ const lobe="M0,-8C-38,-8 -58,-40 -52,-74C-46,-102 -22,-114 0,-124C22,-114 46,-102 52,-74C58,-40 38,-8 0,-8Z";
+ for(let k=0;k<4;k++){const t=`rotate(${k*90})`;glass(lobe,GOLD,.95,{transform:t});line(lobe,1.3,{transform:t})}
+ /* four smaller lobes on the diagonals, darker, laid over the centre */
+ const small="M0,-6C-20,-6 -30,-24 -26,-40C-22,-54 -10,-60 0,-64C10,-60 22,-54 26,-40C30,-24 20,-6 0,-6Z";
+ for(let k=0;k<4;k++){const t=`rotate(${45+k*90})`;glass(small,UMBER,.5,{transform:t});line(small,1,{transform:t})}
+ /* spandrels toward the rim on the diagonals */
+ for(let k=0;k<4;k++){const a=45+k*90,[x1,y1]=P(138,a-9),[x2,y2]=P(138,a+9),[x3,y3]=P(104,a);
+  const d=`M${x1},${y1}L${x2},${y2}L${x3},${y3}Z`;glass(d,ASH,.85);line(d,.9)}
+ /* centre */
+ glass(circ(0,0,15),UMBER,.65);line(circ(0,0,15),1.2);line(circ(0,0,8),.7);
+ for(let k=0;k<8;k++){const [x,y]=P(22,k*45+22.5);glass(circ(x,y,1.6),GOLD,.9)}
+ };
+ draw(document.getElementById("rose"),1);draw(document.getElementById("mini"),4.5);
+})();
+</script>
+<script>
+{
+const start=Date.UTC(2026,11,17,17,0);
+const rows=[
+ [0,"Welcome","","Kei introduces the session and the format."],
+ [3,"Jeremiasz","","Jeremiasz demos Sepulka, a canvas where users pull in cards from Are.na, Pinterest or a browser plugin, group them by placing them near each other, and let AI agents read the arrangement to bring in new material.","https://www.sepulka.xyz/"],
+ [14,"Ayse Demir","","Ayse walks through Husserl & Transformers, a short experiment on memory and large language models."],
+ [25,"Daniel Ospina","","Daniel demos Tortoise, a cognitive layer that gives AI agents memory, reasoning and learning through a logical model of how a business and its code work.","https://premiselabs.co/tortoise"],
+ [36,"Mark Elder","","Mark presents his translation project and demos a mnemonic harness that lets users load and manipulate files for AI agents through mnemonic addresses.","https://pims.substack.com"],
+ [47,"Ben Mayhew","","Ben demos the personal RAG system he has built over the past year to handle all of his context."],
+ [58,"Simon Hudson","","Simon demos Potted Plant, a platform built on the Subjective Ontology Protocol that gives groups of agents and humans a shared relational memory, which he has so far tested on synthetic data."],
+ [69,"Open discussion","","Shared interests across the projects and possible collaborations."],
+ [85,"Kei Kreutler","","Kei gives an overview of the group’s 2026 conversations and presents the group’s 2027 research focus on memory as a sense."],
+ [90,"Close","",""]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sel=document.getElementById("tz"),run=document.getElementById("run");
+const valid=z=>{try{new Intl.DateTimeFormat("en",{timeZone:z});return true}catch(e){return false}};
+let local="";try{local=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+const common=[["America/Los_Angeles","Pacific (PT)"],["America/Denver","Mountain (MT)"],["America/Chicago","Central (CT)"],["America/New_York","Eastern (ET)"],["America/Sao_Paulo","São Paulo"],["UTC","UTC"],["Europe/London","London"],["Europe/Berlin","Central Europe (CET)"],["Europe/Istanbul","Istanbul"],["Asia/Kolkata","India (IST)"],["Asia/Singapore","Singapore"],["Asia/Tokyo","Tokyo"],["Australia/Sydney","Sydney"]];
+let all=[];try{all=Intl.supportedValuesOf("timeZone")}catch(e){}
+const known=new Set(common.map(c=>c[0]));
+let saved=null;try{saved=localStorage.getItem("mrg-tz")}catch(e){}
+let cur=saved&&valid(saved)?saved:(local&&valid(local)?local:"UTC");
+const opt=(v,l)=>`<option value="${esc(v)}">${esc(l)}</option>`;
+sel.innerHTML=(local&&valid(local)?`<optgroup label="Detected">${opt(local,local.replace(/_/g," ")+" (this device)")}</optgroup>`:"")+
+ `<optgroup label="Common">${common.map(c=>opt(c[0],c[1])).join("")}</optgroup>`+
+ (all.length?`<optgroup label="All time zones">${all.filter(z=>!known.has(z)&&z!==local).map(z=>opt(z,z.replace(/_/g," "))).join("")}</optgroup>`:"");
+const fmt=(m,z)=>new Intl.DateTimeFormat("en-US",{timeZone:z,hour:"numeric",minute:"2-digit"}).format(new Date(start+m*60000));
+const host=u=>u.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"");
+const render=()=>{
+ const z=cur;
+ run.innerHTML=rows.map(([m,n,tag,d,u])=>`<li><time>${esc(fmt(m,z))}</time><span class="who">${esc(n)}${tag?` <span class="tag">(${esc(tag)})</span>`:""}${d?`<br>${esc(d)}${u?` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(host(u))}</a>`:""}`:""}</span></li>`).join("");
+};
+sel.value=cur;if(sel.value!==cur){sel.insertAdjacentHTML("afterbegin",opt(cur,cur));sel.value=cur}
+sel.addEventListener("change",()=>{cur=sel.value;try{localStorage.setItem("mrg-tz",cur)}catch(e){}render()});
+render();
+}
+</script>
+</body>
+</html>

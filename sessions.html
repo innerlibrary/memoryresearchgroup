@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sessions and Reading List</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon-512.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex, noarchive, nosnippet, noimageindex">
+<meta name="description" content="Memory Research Group hosts public sessions online every two weeks. During the sessions, we read a short text on the concept of memory to ground the discussion.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Memory Research Group">
+<meta property="og:title" content="Sessions and Reading List">
+<meta property="og:description" content="Memory Research Group hosts public sessions online every two weeks. During the sessions, we read a short text on the concept of memory to ground the discussion.">
+<meta property="og:url" content="https://memoryresearch.group/sessions">
+<meta property="og:image" content="https://memoryresearch.group/og/mrg.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://memoryresearch.group/og/mrg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Marcellus+SC&display=swap">
+<style>
+/* Layout: one narrow reading column, like a printed leaflet, with a hand-drawn emblem and hand-ruled dividers. Deliberately single-theme: white paper, black ink. */
+:root{
+  --paper:#ffffff; --ink:#420f07; --ink-soft:#420f07; --rule:#420f07;
+  --sapphire:#142b63; --garnet:#6b1328; --viridian:#173f36; --gold:#edb042; --gold-deep:#b97d1f;
+  --display:"Marcellus","EB Garamond",Georgia,"Times New Roman",serif;
+  --italic:"EB Garamond",Georgia,"Times New Roman",serif;
+  --caps:"Marcellus SC","Marcellus",Georgia,serif;
+  --body:"EB Garamond",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+html,body{background:var(--paper);color:var(--ink)}
+body{font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{max-width:40rem;margin:0 auto;padding-block:28px 64px;display:flex;flex-direction:column;gap:30px}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--ink);text-decoration-thickness:2px}
+a:focus-visible{outline:2px dashed var(--ink);outline-offset:3px}
+header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px}
+.mark{font-family:var(--caps);font-size:1.05rem;letter-spacing:.14em;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;font-family:var(--italic);font-style:italic;font-size:1.05rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{display:flex;flex-direction:column;align-items:center;gap:26px}
+.emblem{width:min(260px,70vw);height:auto;display:block}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;letter-spacing:.01em;text-align:center;margin:0;text-wrap:balance}
+.lede{margin:0;font-size:1.12rem}
+.lede em{font-style:italic}
+h2{font-family:var(--caps);font-weight:400;font-size:1.45rem;letter-spacing:.12em;margin:0 0 16px}
+section p{margin:0 0 12px}
+.rule{display:block;width:100%;height:14px}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.plain li{padding-left:1.1em;position:relative}
+ul.plain li::before{content:"";position:absolute;left:0;top:.62em;width:.42em;height:.42em;border:1px solid var(--ink);border-radius:50%}
+.when{font-family:var(--italic);font-style:italic}
+.pairs li{display:grid;grid-template-columns:1fr;gap:2px}
+.more{font-family:var(--italic);font-style:italic;font-size:1.08rem}
+.foot{font-size:.95rem;color:var(--ink-soft)}
+@media (min-width:640px){.hero{gap:30px}}
+.rose-link{display:block;border-radius:50%;line-height:0}
+.rose-link .glz{opacity:1;transition:opacity .5s ease}
+.rose-link .emblem{transition:transform .6s ease}
+.rose-link:hover .glz,.rose-link:focus-visible .glz{opacity:1}
+.rose-link:hover .emblem,.rose-link:focus-visible .emblem{transform:scale(1.025)}
+.rose-link:focus-visible{outline:2px dashed var(--ink);outline-offset:6px}
+.intro{display:flex;flex-direction:column;gap:12px}
+.intro p{margin:0}
+.q1{font-family:var(--display);font-size:clamp(1.7rem,5vw,2.2rem);line-height:1.1;text-align:center}
+.q2{font-family:var(--italic);font-style:italic;font-size:1.2rem;text-align:center;text-wrap:balance;margin-bottom:6px!important}
+.cta{display:inline-block;font-family:var(--display);font-style:normal;font-size:1rem;letter-spacing:.04em;text-decoration:none;padding:7px 16px;border:1px solid var(--ink);border-radius:2px}
+.cta:hover{background:var(--ink);color:var(--paper)}
+.intro .cta{align-self:center}
+.intro p:has(.cta){text-align:center}
+.zones{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--caps);font-size:.95rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.zones span{padding:0 12px;border-left:1px solid var(--ink)}
+.zones span:first-child{padding-left:0;border-left:0}
+details.local{margin:0 0 16px}
+details.local summary{cursor:pointer;font-family:var(--italic);font-style:italic;font-size:1rem;width:max-content;max-width:100%}
+details.local ul{margin-top:10px}
+.tzname{color:var(--ink-soft);font-size:.92rem}
+.tzname::before{display:none}
+.sessions{margin-bottom:16px}
+.add{font-family:var(--italic);font-style:italic;font-size:.9rem;color:var(--ink-soft);white-space:nowrap}
+.links2{display:flex;flex-wrap:wrap;gap:6px 22px}
+.years{display:flex;flex-direction:column;gap:20px}
+.year{display:grid;grid-template-columns:4.2rem 1fr;gap:12px}
+.yr{font-family:var(--caps);font-size:1.15rem;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+.yt{min-width:0}
+.yt p{margin:0 0 6px}
+.rq{font-style:italic}
+.tbd{color:var(--ink);font-style:italic;font-size:.95em;opacity:.8}
+section{display:flex;flex-direction:column;gap:14px}
+section p,section h2{margin:0}
+section h2{margin-bottom:4px}
+.intro{gap:14px}
+.cta-wrap{text-align:center;margin:26px 0!important}
+.cta{text-transform:uppercase;letter-spacing:.14em!important;font-size:.92rem!important;padding:11px 22px!important}
+ol.sessions{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--ink)}
+.sess{display:grid;grid-template-columns:4.4rem 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(66,15,7,.25)}
+.sd{display:flex;flex-direction:column;align-items:flex-start;line-height:1.05}
+.sm{font-family:var(--caps);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.sday{font-family:var(--display);font-size:2rem}
+.sw{min-width:0;display:flex;flex-direction:column;gap:2px}
+.st{font-family:var(--display);font-size:1.2rem}
+.sk{font-size:1rem}
+.sx{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.9rem;color:var(--ink-soft);margin-top:4px}
+.groups{display:flex;flex-direction:column;gap:16px}
+.grp{display:grid;grid-template-columns:4.4rem 1fr;gap:16px}
+.gl{font-family:var(--caps);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.gi{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.yt p{margin:0 0 8px}
+@media (max-width:420px){.sess,.grp,.year{grid-template-columns:3.6rem 1fr;gap:12px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Type system: three styles only.
+   1. Headings: Marcellus, uppercase (section headings, plus "What is memory?").
+   2. Labels: Marcellus, small, uppercase, letter-spaced (masthead, menu, buttons, dates, years, group labels, times).
+   3. Text: EB Garamond at one size, black; italic only for titles of works. */
+.mark,nav a,.cta,.zones span,.yr,.sm,.sday,.gl{font-family:var(--display)!important;font-style:normal!important;font-weight:400;font-size:.8rem!important;letter-spacing:.14em!important;text-transform:uppercase}
+nav{font-family:var(--display);font-style:normal}
+h2{font-family:var(--display);text-transform:uppercase}
+.q2,.rq,.more,.add,.st,.sk,.sx,.when{font-family:var(--body)!important;font-style:normal!important;font-size:1em!important;color:var(--ink)!important}
+.q2 em,.sk em,.rq em{font-style:italic}
+.sk em{font-style:italic!important}
+.sd{flex-direction:row!important;gap:.4em;padding-top:4px}
+.sday{line-height:1.05}
+.sw{gap:0}
+.sx{margin-top:2px}
+.yr,.gl{padding-top:4px}
+.q2{text-align:center}
+
+/* sessions: one rule weight throughout, with room above the list */
+ol.sessions{border-top:1px solid rgba(66,15,7,.3)!important;margin-top:14px!important}
+.sess{border-bottom:1px solid rgba(66,15,7,.3)!important}
+.arrow{font-family:var(--body);font-style:italic;font-size:1em}
+
+/* upcoming sessions: a plain two-column list, no rules */
+h3.sub{font-family:var(--display);font-weight:400;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin:10px 0 0}
+ol.sessions{border-top:0!important;margin:0!important;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.sess{display:grid!important;grid-template-columns:4.4rem 1fr;gap:16px;padding:0!important;border-bottom:0!important}
+.sess .sm{padding-top:3px;white-space:nowrap}
+.sess .sw{display:block;min-width:0}
+section .cta-wrap{margin:6px 0!important}
+ol.sessions{margin-top:0!important}
+
+header.top nav a{font-family:var(--italic)!important;font-style:italic!important;font-size:1.05rem!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important}
+header.top nav a:hover{text-decoration:underline!important;color:var(--ink)}
+
+.cta-wrap,section .cta-wrap,.intro .cta-wrap{margin:20px 0!important}
+ol.sessions{margin-top:-4px!important}
+
+
+/* sticky gold header bar */
+html{font-size:18px}
+body{font-size:17px!important}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--gold)}
+header.bar{display:block!important;position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--gold);
+  margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.bar-in{max-width:40rem;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 20px}
+.bar .mark{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.bar .mini{width:20px;height:20px;flex:none}
+.bar .mini .glz{filter:none}
+header.top.bar nav a{font-size:17px!important}
+header.top.bar nav a:hover{color:var(--ink)!important;text-decoration:underline!important}
+.bar a:focus-visible{outline-color:var(--ink)}
+section,[id]{scroll-margin-top:72px}
+
+/* wordmark as tall as the icon; more room above the emblem */
+.bar .mark span{font-size:17px!important;letter-spacing:.12em!important;line-height:1.2}
+.bar .mark{gap:12px}
+@media (max-width:520px){.bar .mini{width:18px;height:18px}header.bar{padding-top:16px!important;padding-bottom:14px!important}.bar-in{row-gap:10px!important}}
+.page{padding-top:64px!important}
+
+html,body{margin:0}
+</style>
+<style>
+.groups .grp p{margin:0}
+.grp{grid-template-columns:6.4rem 1fr!important}
+ol.sessions{gap:14px!important}
+.desc{display:inline-block;margin-top:2px}
+.q1{margin-bottom:6px!important}
+</style>
+<style>
+ol.sessions{gap:0!important;margin-top:6px!important}
+ol.sessions .sess{padding:12px 0!important;border-bottom:1px solid rgba(66,15,7,.14)!important}
+ol.sessions .sess:first-child{border-top:1px solid rgba(66,15,7,.14)!important}
+.rose{line-height:0}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="wob" x="-5%" y="-150%" width="110%" height="400%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.4"/></filter>
+  <filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter>
+  <filter id="glaze" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="grain"/><feComposite in="SourceGraphic" in2="grain" operator="in" result="g"/><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="w"/><feDisplacementMap in="g" in2="w" scale="5"/></filter>
+  <symbol id="r" viewBox="0 0 600 14" preserveAspectRatio="none"><path d="M2,7 Q150,4 300,7.5 T598,6.5" fill="none" stroke="#420f07" stroke-width="1.2" filter="url(#wob)"/><path d="M4,9 Q160,7 310,9.4 T596,8.6" fill="none" stroke="#420f07" stroke-width=".5" opacity=".55" filter="url(#wob)"/></symbol>
+</svg>
+
+<header class="top bar">
+  <div class="bar-in">
+    <a class="mark" href="./"><svg class="mini" id="mini" viewBox="-156 -156 312 312" aria-hidden="true"><g class="glz" filter="url(#glaze)" style="mix-blend-mode:multiply"></g><g class="ink" fill="none" stroke="#420f07" stroke-linecap="round" stroke-linejoin="round"></g></svg><span>MEMORY RESEARCH GROUP</span></a>
+    <nav aria-label="Sections"><a href="./#sessions">Sessions</a><a href="./#research">Research</a><a href="./#background">Background</a></nav>
+  </div>
+</header>
+
+<div class="page">
+  <div class="hero">
+    <div class="rose">
+      <svg class="emblem" id="rose" viewBox="-156 -156 312 312" role="img" aria-label="A quatrefoil emblem">
+        <g class="glz" filter="url(#glaze)" style="mix-blend-mode:multiply"></g>
+        <g class="ink" fill="none" stroke="#420f07" stroke-linecap="round" stroke-linejoin="round" filter="url(#ink)"></g>
+      </svg>
+    </div>
+  </div>
+
+  <section class="intro" aria-label="Sessions and reading list">
+    <p>The group hosts public sessions online every two weeks. During the sessions, we read a short text on the concept of memory to ground the discussion. The readings come from fields like history, philosophy, theology, biology, and computer science. Everyone is welcome to join, and no preparation is required.</p>
+    <p>When and where: Every other Thursday on the <a href="https://discord.gg/FdbwqmKX6S" target="_blank" rel="noopener">Protocol Institute Discord</a> #nebraska-room voice channel at <span id="utc">17:00 UTC</span><span id="localLine" hidden></span></p>
+  </section>
+
+  <svg class="rule" aria-hidden="true"><use href="#r"/></svg>
+
+  <section id="format" aria-labelledby="h-format">
+    <h2 id="h-format">SESSION FORMAT</h2>
+    <div class="groups">
+      <div class="grp"><div class="gl">Intro</div><p>The first 15–20 minutes is an introduction to the text plus context on how it complements previous sessions. Then the facilitator asks one reflection question to keep in mind while reading.</p></div>
+      <div class="grp"><div class="gl">Reading</div><p>The next 20 minutes is silent reading.</p></div>
+      <div class="grp"><div class="gl">Discussion</div><p>The remaining 20–25 minutes is a facilitated group discussion. Sometimes discussions extend slightly past the hour.</p></div>
+    </div>
+  </section>
+
+  <svg class="rule" aria-hidden="true"><use href="#r"/></svg>
+
+  <section id="y2026" aria-labelledby="h-2026">
+    <h2 id="h-2026">2026 READING LIST</h2>
+    <p>Research Question: Where does memory reside?</p>
+    <p>We began with a canonical text on memory, Plato’s <em>Phaedrus</em>, which calls writing a “pharmakon,” a word that means both remedy and poison, since it makes memory endure outside us while it dims our inner knowing. The rest of the year tested this claim, asking where memory really resides when technology expands our senses. With Augustine’s <em>Confessions</em> Book X and the medievalist Mary Carruthers, memory appeared as a practice that combined inner knowing with an inexhaustible “memorial store.” We then followed memory out of the body into flint tools, writing, and machines. In the fall, the question moved into fields, environments, and the habits of nature. Throughout, we asked whether the answer changed once we considered memory a live process rather than a latent storehouse.</p>
+    <ol class="sessions">
+      <li class="sess"><span class="sm">Feb 19</span><span class="sw">Plato, <em>Phaedrus</em></span></li>
+      <li class="sess"><span class="sm">Mar 19</span><span class="sw">Mary Carruthers, <em>The Craft of Thought</em>, part 1</span></li>
+      <li class="sess"><span class="sm">Apr 16</span><span class="sw">Mary Carruthers, <em>The Craft of Thought</em>, part 2</span></li>
+      <li class="sess"><span class="sm">Jun 4</span><span class="sw">Augustine, <em>Confessions</em> Book X</span></li>
+      <li class="sess"><span class="sm">Jun 18</span><span class="sw">Sachiko Kusukawa, “A Manual Computer for Reckoning Time,” from <em>Writing on Hands: Memory and Knowledge in Early Modern Europe</em></span></li>
+      <li class="sess"><span class="sm">Jul 2</span><span class="sw">Ted Chiang, “Exhalation”</span></li>
+      <li class="sess"><span class="sm">Jul 16</span><span class="sw">André Leroi-Gourhan, <em>Gesture and Speech</em>, “The Freeing of Memory”</span></li>
+      <li class="sess"><span class="sm">Jul 30</span><span class="sw">André Leroi-Gourhan, <em>Gesture and Speech</em>, “The Expanding Memory” and “Gesture and Program”</span></li>
+      <li class="sess"><span class="sm">Aug 13</span><span class="sw">Bernard Stiegler, <em>Technics and Time, Volume 1</em>, “Who? What? The Invention of the Human”</span></li>
+      <li class="sess"><span class="sm">Aug 27</span><span class="sw">Bernard Stiegler, “Memory,” from <em>Critical Terms for Media Studies</em></span></li>
+      <li class="sess"><span class="sm">Sep 10</span><span class="sw">Francisco Varela, Evan Thompson and Eleanor Rosch, <em>The Embodied Mind</em>, chapter 9</span></li>
+      <li class="sess"><span class="sm">Sep 24</span><span class="sw">Michael Levin, “Ingressing Minds,” part 1</span></li>
+      <li class="sess"><span class="sm">Oct 8</span><span class="sw">Michael Levin, “Ingressing Minds,” part 2</span></li>
+      <li class="sess"><span class="sm">Oct 22</span><span class="sw">Rupert Sheldrake, <em>The Presence of the Past</em></span></li>
+      <li class="sess"><span class="sm">Nov 5</span><span class="sw">Charles S. Peirce, “The Law of Mind” (1892)</span></li>
+      <li class="sess"><span class="sm">Nov 19</span><span class="sw">Nikolai Kukushkin, <em>One Hand Clapping: Unraveling the Mystery of the Human Mind</em></span></li>
+      <li class="sess"><span class="sm">Dec 3</span><span class="sw">Xunzi, <em>Basic Writings</em> (chapters from “Encouraging Learning,” “Cultivating Oneself,” “A Discussion of Rites”)</span></li>
+      <li class="sess"><span class="sm">Dec 17</span><span class="sw"><a href="2026/demo-day/">P2P Demo Day</a></span></li>
+    </ol>
+  </section>
+
+  <svg class="rule" aria-hidden="true"><use href="#r"/></svg>
+
+  <section id="y2025" aria-labelledby="h-2025">
+    <h2 id="h-2025">2025 READING LIST</h2>
+    <p>Research Question: How do mediums influence memory?</p>
+    <p>After opening with the art of memory, we turned to different scientific approaches to memory. These ranged from memory in neural structures to how distributed systems of people, tools, and environments constitute memory. For the remaining months of the year, we focused on digital mediums, following the history of memory in computing from early abstraction to today’s challenges with AI. Along the way, we read about magnetic cores, magnetic tape, hard disks, and the evolution of cache design. Throughout, we asked how much our contemporary concept of memory borrows from computing, and how—from medium to medium—that concept subtly shifts.</p>
+    <ol class="sessions">
+      <li class="sess"><span class="sm">Jun 25</span><span class="sw"><a href="https://www.youtube.com/watch?v=KYTfwgZAvQ8" target="_blank" rel="noopener">Town Hall kickoff</a></span></li>
+      <li class="sess"><span class="sm">Jun 26</span><span class="sw">Frances A. Yates, <em>The Art of Memory</em></span></li>
+      <li class="sess"><span class="sm">Jul 10</span><span class="sw">Edwin Hutchins, <em>Cognition in the Wild</em></span></li>
+      <li class="sess"><span class="sm">Jul 24</span><span class="sw">Michael Levin, “The Space of Possible Minds” and “Endogenous Bioelectric Networks Store Non-Genetic Patterning Information During Regeneration and Development”</span></li>
+      <li class="sess"><span class="sm">Aug 7</span><span class="sw">John O’Keefe and Lynn Nadel, <em>The Hippocampus as a Cognitive Map</em></span></li>
+      <li class="sess"><span class="sm">Aug 21</span><span class="sw">Mary Carruthers, <em>The Craft of Thought</em></span></li>
+      <li class="sess"><span class="sm">Sep 4</span><span class="sw">Speedrun research on the neuroscience of memory</span></li>
+      <li class="sess"><span class="sm">Sep 18</span><span class="sw">Mary Carruthers, <em>The Book of Memory</em>, chapter 2</span></li>
+      <li class="sess"><span class="sm">Oct 2</span><span class="sw">Open discussion session</span></li>
+      <li class="sess"><span class="sm">Oct 16</span><span class="sw">Amit Bahree, “What is KV Cache in LLMs and How Does It Help?”</span></li>
+      <li class="sess"><span class="sm">Oct 30</span><span class="sw">Alan J. Smith, “Cache Memory Design: An Evolving Art” (1987)</span></li>
+      <li class="sess"><span class="sm">Nov 13</span><span class="sw">Paul E. Ceruzzi, <em>A History of Modern Computing</em>, and the Computer History Museum on magnetic core memory</span></li>
+      <li class="sess"><span class="sm">Dec 3</span><span class="sw">Matthew Kirschenbaum, “Extreme Inscription: Towards a Grammatology of the Hard Drive”</span></li>
+      <li class="sess"><span class="sm">Dec 11</span><span class="sw">Italo Calvino, <em>Invisible Cities</em></span></li>
+    </ol>
+  </section>
+
+</div>
+
+<script>
+(function(){
+ /* the quatrefoil emblem, after the Demo Day graphics */
+ const NS="http://www.w3.org/2000/svg";
+ const draw=(svg,W)=>{if(!svg)return;
+ const G=svg.querySelector(".glz"),K=svg.querySelector(".ink");
+ const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+ const P=(r,deg)=>{const a=(deg-90)*Math.PI/180;return [r*Math.cos(a),r*Math.sin(a)]};
+ const circ=(x,y,r)=>`M${x+r},${y}A${r},${r} 0 1 1 ${x-r},${y}A${r},${r} 0 1 1 ${x+r},${y}Z`;
+ const line=(d,w,extra)=>el("path",Object.assign({d,"stroke-width":w*W},extra||{}),K);
+ const glass=(d,c,op,extra)=>el("path",Object.assign({d,fill:c,opacity:op},extra||{}),G);
+ const GOLD="#edb042",UMBER="#704c40",ASH="#cebfbf";
+ /* rim */
+ line(circ(0,0,150),1.6);line(circ(0,0,144),.6);
+ /* four great lobes, each with a small point at its outer edge */
+ const lobe="M0,-8C-38,-8 -58,-40 -52,-74C-46,-102 -22,-114 0,-124C22,-114 46,-102 52,-74C58,-40 38,-8 0,-8Z";
+ for(let k=0;k<4;k++){const t=`rotate(${k*90})`;glass(lobe,GOLD,.95,{transform:t});line(lobe,1.3,{transform:t})}
+ /* four smaller lobes on the diagonals, darker, laid over the centre */
+ const small="M0,-6C-20,-6 -30,-24 -26,-40C-22,-54 -10,-60 0,-64C10,-60 22,-54 26,-40C30,-24 20,-6 0,-6Z";
+ for(let k=0;k<4;k++){const t=`rotate(${45+k*90})`;glass(small,UMBER,.5,{transform:t});line(small,1,{transform:t})}
+ /* spandrels toward the rim on the diagonals */
+ for(let k=0;k<4;k++){const a=45+k*90,[x1,y1]=P(138,a-9),[x2,y2]=P(138,a+9),[x3,y3]=P(104,a);
+  const d=`M${x1},${y1}L${x2},${y2}L${x3},${y3}Z`;glass(d,ASH,.85);line(d,.9)}
+ /* centre */
+ glass(circ(0,0,15),UMBER,.65);line(circ(0,0,15),1.2);line(circ(0,0,8),.7);
+ for(let k=0;k<8;k++){const [x,y]=P(22,k*45+22.5);glass(circ(x,y,1.6),GOLD,.9)}
+ };
+ draw(document.getElementById("rose"),1);draw(document.getElementById("mini"),4.5);
+})();
+</script>
+<script>
+(function(){
+ const D=["2026-11-19T12:00:00-05:00","2026-12-03T12:00:00-05:00","2026-12-17T12:00:00-05:00"];
+ const now=Date.now();const iso=D.find(x=>new Date(x).getTime()+90*60000>now)||D[D.length-1];const d=new Date(iso);
+ let tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+ try{document.getElementById("utc").textContent=new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"}).format(d)+" UTC";
+  const wd=(new Intl.DateTimeFormat(undefined,{weekday:"long"}).format(d))||"Thursday";
+  const tm=new Intl.DateTimeFormat(undefined,{hour:"numeric",minute:"2-digit"}).format(d);
+  const place=tz&&!/^(Etc\/)?(UTC|GMT)$/.test(tz)?tz.split("/").pop().replace(/_/g," "):"";
+  if(place){const ll=document.getElementById("localLine");ll.textContent=" (in your device’s current time zone, that’s "+wd+" at "+tm+" ("+place+"))";ll.hidden=false}}catch(e){}
+})();
+</script>
+</body>
+</html>
